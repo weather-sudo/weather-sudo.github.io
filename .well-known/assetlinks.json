@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.weather_sudo.twa",
+      "sha256_cert_fingerprints": [
+        "81:CC:09:1E:69:18:4A:25:5D:F2:FA:20:CE:E4:85:40:1E:8B:C7:EF:97:17:7E:2C:AD:A7:E0:F8:50:F6:0B:FA"
+      ]
+    }
+  }
+]
