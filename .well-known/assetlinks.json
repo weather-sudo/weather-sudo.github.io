@@ -10,5 +10,17 @@
         "81:CC:09:1E:69:18:4A:25:5D:F2:FA:20:CE:E4:85:40:1E:8B:C7:EF:97:17:7E:2C:AD:A7:E0:F8:50:F6:0B:FA"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.weather_sudo.amir",
+      "sha256_cert_fingerprints": [
+        "C9:D5:A6:D4:08:84:09:B9:F7:A1:51:99:1E:3A:E6:64:FF:BF:81:EF:D5:5E:70:31:F4:56:84:C7:59:FF:DC:8F"
+      ]
+    }
   }
 ]
