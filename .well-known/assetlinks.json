@@ -22,5 +22,17 @@
         "C9:D5:A6:D4:08:84:09:B9:F7:A1:51:99:1E:3A:E6:64:FF:BF:81:EF:D5:5E:70:31:F4:56:84:C7:59:FF:DC:8F"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.weather0910239458_sudo.twa",
+      "sha256_cert_fingerprints": [
+        "CC:D7:92:0D:5E:F1:7C:5C:C1:26:6D:33:1D:18:3B:F8:92:CC:51:C7:C3:AB:3E:4D:37:DD:34:2C:A9:46:A6:B9"
+      ]
+    }
   }
 ]
